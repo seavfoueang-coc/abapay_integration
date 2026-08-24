@@ -1,0 +1,16 @@
+{
+  "name": "aba-pay-telegram-integration",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test",
+    "telegram:login": "node scripts/telegram-login.js",
+    "setup": "npm install --omit=optional --no-audit --no-fund"
+  },
+  "dependencies": {
+    "telegram": "^2.26.22"
+  }
+}
